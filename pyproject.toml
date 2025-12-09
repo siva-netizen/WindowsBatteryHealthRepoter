@@ -1,0 +1,20 @@
+[project]
+name = "batteryreporter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "fastapi>=0.124.0",
+    "kaleido>=1.2.0",
+    "langchain-cerebras>=0.8.2",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.1.2",
+    "langchain-openai>=1.1.1",
+    "lxml>=6.0.2",
+    "markdown>=3.10",
+    "pandas>=2.3.3",
+    "plotly>=6.5.0",
+    "uvicorn>=0.38.0",
+]
